@@ -1,0 +1,2 @@
+//IN THE TERMINAL [TYPESCRIPT / REACT]
+npx create-react-app my-app --template typescript
